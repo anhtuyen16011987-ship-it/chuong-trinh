@@ -1,0 +1,24 @@
+CÀI APP "TRA CỨU CHƯƠNG TRÌNH CẮT" RA MÀN HÌNH IPHONE
+
+Cách 1 (nhanh, không cần máy chủ riêng) - Netlify Drop:
+1. Giải nén file zip trên máy tính.
+2. Vào https://app.netlify.com/drop (đăng ký miễn phí) và kéo cả thư mục đã giải nén vào.
+3. Netlify cho 1 link dạng https://xxxx.netlify.app
+
+Cách 2 - GitHub Pages:
+1. Tạo repo mới, upload toàn bộ file trong thư mục.
+2. Settings > Pages > Deploy from branch (main, /root).
+3. Link: https://tenban.github.io/ten-repo/
+
+Cài lên iPhone (bắt buộc dùng Safari):
+1. Mở link ở trên bằng Safari.
+2. Bấm nút Chia sẻ (hình vuông có mũi tên lên).
+3. Chọn "Thêm vào MH chính" (Add to Home Screen) > Thêm.
+4. Mở app từ icon ngoài màn hình. App chạy toàn màn hình và dùng được khi không có mạng.
+
+Lần đầu mở app từ icon: bấm "Cập nhật file Excel" và chọn file Excel để nạp dữ liệu
+(app trên màn hình chính có bộ nhớ riêng, tách khỏi Safari).
+Khi có file mới, chỉ cần bấm lại nút này.
+
+Lưu ý: PWA phải chạy qua https, mở trực tiếp file index.html từ iPhone sẽ không cài được.
+Khi sửa code và đưa bản mới lên, đổi 'cutprog-v1' trong sw.js thành 'cutprog-v2' để iPhone lấy bản mới.
